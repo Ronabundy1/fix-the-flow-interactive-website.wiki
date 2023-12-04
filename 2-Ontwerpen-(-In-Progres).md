@@ -12,3 +12,15 @@ Papier schetsen
 
 
 ![220cd1c9-efa2-449e-8aa3-e95df61e0ee3](https://github.com/Ronabundy1/fix-the-flow-interactive-website/assets/118179932/1f2c0e13-f446-4beb-b9de-1191b0d0c05c)
+
+Canvas ontwerpen:
+
+<img width="678" alt="Wireflow interactief" src="https://github.com/Ronabundy1/fix-the-flow-interactive-website/assets/118179932/14c98a2a-92c4-491e-a330-429589dda54e">
+
+
+<img width="731" alt="Schermafbeelding 2023-12-04 130607 wireflow2" src="https://github.com/Ronabundy1/fix-the-flow-interactive-website/assets/118179932/73ba5d88-2455-4798-bba6-286a74b6d4a9">
+
+
+
+
+
