@@ -15,6 +15,12 @@ Canvas ontwerpen:
 <img width="731" alt="Schermafbeelding 2023-12-04 130607 wireflow2" src="https://github.com/Ronabundy1/fix-the-flow-interactive-website/assets/118179932/73ba5d88-2455-4798-bba6-286a74b6d4a9">
 
 
+WireFlow:
+
+![f45f1c81-a33c-4b1a-af38-e196dd9e8f6d](https://github.com/Ronabundy1/fix-the-flow-interactive-website/assets/118179932/dc8240cf-4c93-4792-b585-02ecb2421181)
+
+
+
 
 
 
