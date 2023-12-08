@@ -14,3 +14,5 @@ Probeer meer Content aan de website toe toevoegen( Content zit in een Bestand in
 Probeer meer Foto's te Plaatsen van de Brain App 
 Bekijk de mogelijkheid om meer Video's te plaatsen over Spatwaterzelf 
 
+User story: Als gebruiker wil ik op de website inhoud/content zien die verandert op de dezelfde locatie. Dat kan een Sectie tekst zijn of een afbeelding van de brain app
+
