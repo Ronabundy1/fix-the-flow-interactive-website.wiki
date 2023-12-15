@@ -6,12 +6,10 @@ User story: Als gebruiker wil ik op de website inhoud/content zien die verandert
 
 ### Scenario.
 Je bent een jonge investeerder, en wil snel op de website vinden wat waaraan ik wil investeerder.
-en weet wat hij kan vinden als hij/zij op de knop klikt. 
+en weet wat hij kan vinden als hij/zij op de knop klikt. dat wil ik snel kunnen vinden als investeerder.
 
-### Scenario 2
-ik kan zien wat er op de afbeelding te zien is of waarover het zal gaan.
 
-Het probleem van spatwater wordt op de browser weergeven, als de gebruiker op de knop (De oplossing) klikt met de muis, dan zie je inhoud met onderwerp over de oplossing te zien op de browser op dezelfde browser, dus het beantwoord de de vraag ( Wat is het probleem)
+Het probleem van spatwater wordt op de browser weergeven, dan zie je inhoud met onderwerp over de oplossing te zien op de browser op dezelfde browser, dus het beantwoord de de vraag ( Wat is het probleem)
 
 ### Waarom?
 Je moet op de knop klikken om het antwoord (De oplossing) te vinden.
