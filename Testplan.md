@@ -3,7 +3,6 @@ Ik heb alleen een interactie ontworpen voor mijn opdrachtgever die ik wil testen
 
 User story: Als gebruiker wil ik op de website inhoud/content zien die verandert op de dezelfde locatie. Dat kan een Sectie tekst zijn of een afbeelding van de brain-app
 
-User story: Als gebruiker kan ik zien krijgen waar spatwater mee werkt doormiddel van tekst dat wordt weergeven op de afbeeldingen in de gallerij
 
 ### Scenario.
 Je bent een jonge investeerder, en wil snel op de website vinden wat waaraan ik wil investeerder.
