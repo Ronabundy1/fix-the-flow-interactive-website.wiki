@@ -9,6 +9,8 @@ User story: Als gebruiker kan ik zien krijgen waar spatwater mee werkt doormidde
 Je bent een jonge investeerder, en wil snel op de website vinden wat waaraan ik wil investeerder.
 en weet wat hij kan vinden als hij/zij op de knop klikt. 
 
+### Scenario 2
+ik kan zien wat er op de afbeelding te zien is of waarover het zal gaan.
 
 Het probleem van spatwater wordt op de browser weergeven, als de gebruiker op de knop (De oplossing) klikt met de muis, dan zie je inhoud met onderwerp over de oplossing te zien op de browser op dezelfde browser, dus het beantwoord de de vraag ( Wat is het probleem)
 
