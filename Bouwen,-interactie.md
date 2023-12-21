@@ -51,7 +51,7 @@ Om de interactieve functionaliteit op de webpagina mogelijk te maken, heb ik Jav
 
     
 
-Om ervoor te zorgen dat de webpagina interactief is, heb ik JavaScript gebruikt. Hier is wat de code doet:
+Hier is wat de code doet:
 
  **Wat doet de code?**
    - Wanneer de pagina wordt geladen, luistert de code naar klikken op knoppen.
@@ -63,6 +63,19 @@ Om ervoor te zorgen dat de webpagina interactief is, heb ik JavaScript gebruikt.
 
 
 ### Uitvoering
+
+
+<img width="1022" alt="sectie probleem" src="https://github.com/Ronabundy1/fix-the-flow-interactive-website/assets/118179932/a3404567-6952-4643-b348-ba70a2548ffd">
+
+
+ **Wat doet de code?**
+   - Wanneer de pagina wordt geladen, luistert de code naar klikken op knoppen.
+   - Er zijn twee knoppen: één voor het 'Probleem' en één voor de 'Oplossing'.
+
+ **Wat gebeurt er als er op de knoppen wordt geklikt?**
+   - Als je op de 'Probleem' knop klikt, wordt het **Probleem** gedeelte verborgen en het 'Oplossing' gedeelte weergeven.
+   - Als je op de 'Oplossing' knop klikt, wordt het **Oplossing** gedeelte verborgen en het weer het probleem weergeven
+
 
 
 
