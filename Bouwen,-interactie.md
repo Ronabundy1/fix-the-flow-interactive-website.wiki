@@ -77,6 +77,9 @@ Hier is wat de code doet:
    - Als je op de 'Oplossing' knop klikt, wordt het **Oplossing** gedeelte verborgen en het weer het probleem weergeven
 
 
+<img width="1062" alt="Schermafbeelding 2023-12-21 201443 oplossing" src="https://github.com/Ronabundy1/fix-the-flow-interactive-website/assets/118179932/732aef88-b3e4-4243-b18e-89e4524f318a">
+
+
 
 
 
