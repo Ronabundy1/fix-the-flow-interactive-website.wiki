@@ -2,7 +2,7 @@ Idee ontwerpen:
 
 een idee wat ik aan mijn website wil gaan toevoegen is om de content in de website dynamisch te maken. Dus dat de content dus tekst of plaatjes veranderd op dezelfde positie naar een andere tekst/Afbeelding in
 
-( Nog niet definitief)
+
 
 Op de Website is er een knop of balk, onderaan/ernaast is er een de afbeelding van de brain app weergeven( de Mobile Version hiervan)
 Wanner er op de knopt wordt gedrukt veranderd de afbeelding naar ander pagina van de app bijvoorbeeld: De Homepage
